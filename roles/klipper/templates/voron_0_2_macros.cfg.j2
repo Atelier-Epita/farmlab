@@ -12,7 +12,7 @@ gcode:
     G1 Z10 F3000
     M190 S{BED_TEMP}
     {% if CHAMBER_TEMP > 0 %}
-        TEMPERATURE_WAIT SENSOR="temperature_sensor chamber" MINIMUM={CHAMBER_TEMP}
+        # TEMPERATURE_WAIT SENSOR="temperature_sensor chamber" MINIMUM={CHAMBER_TEMP}
         G4 P300000
     {% else %}
         G4 P60000
